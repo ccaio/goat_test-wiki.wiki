@@ -17,5 +17,5 @@ GoaT delivers data via [API](https://goat.genomehubs.org/api) and for browsing o
 * A summary value is one value that represents one or multiple observations
 * An estimate is one value computed via phylogenetic extrapolation using a defined summary method (e.g. median, mode, max, min, etc.)
 
-For more details on attributes and colour-coded summary values visit our [GoaT help](https://goat.genomehubs.org/help)
+For more details on attributes and colour-coded summary values visit our [GoaT help](https://goat.genomehubs.org/help) page.
 
