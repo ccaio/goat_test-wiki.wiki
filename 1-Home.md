@@ -6,7 +6,7 @@ Genomes on a Tree (GoaT) is a system that collates useful information pertaining
 # GoaT Mission Statement
 To provide a centralised source of genome metadata and help the overall coordination, definition, and tracking of sequencing projects.
 
-# How does GoaT work?
+# How does GoaT Work?
 GoaT delivers data via [API](https://goat.genomehubs.org/api) and for browsing on a dedicated goat.genomehubs.org page. The GoaT web page provides a visual interface for the API queries but also allow retrieval of query results via download.
 
 ## WebUI Search:
